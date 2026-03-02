@@ -1,0 +1,24 @@
+{
+  "name": "Minyvinyl Onbase",
+  "description": "AI-native treasury and phygital mixtape infrastructure built on Base",
+  "url": "https://onbase.minyvinyl.com",
+  "icon": "https://onbase.minyvinyl.com/logo.png",
+  "categories": ["music", "finance", "ai", "creator"],
+  "developer": {
+    "name": "Minyvinyl",
+    "url": "https://minyvinyl.com"
+  },
+  "integrations": {
+    "base": {
+      "chainId": 8453,
+      "smartWallet": true,
+      "paymaster": true,
+      "usdc": true
+    },
+    "farcaster": {
+      "frames": [
+        "https://onbase.minyvinyl.com/api/frames/mixtape"
+      ]
+    }
+  }
+}

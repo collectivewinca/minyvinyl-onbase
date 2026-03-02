@@ -1,0 +1,9 @@
+{
+  "name": "Minyvinyl Onbase",
+  "short_name": "Minyvinyl",
+  "description": "AI-native commerce and phygital music infrastructure on Base",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f2e9",
+  "theme_color": "#d25822"
+}

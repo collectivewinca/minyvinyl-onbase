@@ -1,0 +1,17 @@
+{
+  "name": "minyvinyl-onbase",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/web",
+    "packages/sdk"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace web",
+    "build:web": "npm run build --workspace web",
+    "dev:api": "python -m uvicorn miny_vault.main:app --reload --port 8000 --app-dir apps/api/src",
+    "test:api": "python -m pytest apps/api/tests",
+    "emulator:firestore": "npx firebase emulators:start --only firestore",
+    "emulator:firestore:export": "npx firebase emulators:export ./.firebase-emulator-data"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:onbase.minyvinyl.com)",
+      "Bash(tree \"D:\\Internship\\Projects\\minyvinyl-onbase\\apps\\web\" /F /A)",
+      "Bash(tree:*)",
+      "Read(//d/Internship/Projects/minyfy/**)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
