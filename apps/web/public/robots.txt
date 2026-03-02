@@ -1,0 +1,10 @@
+# All user agents are allowed
+User-agent: *
+Disallow: /admin
+
+# Host declaration (primary domain)
+Host: https://minyfy.minyvinyl.com
+
+# Sitemap locations
+Sitemap: https://minyfy.minyvinyl.com/sitemap.xml
+Sitemap: https://minyfy.minyvinyl.com/sitemap-0.xml
